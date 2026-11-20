@@ -1,11 +1,12 @@
 import React from "react";
 import Header from "../../shared/header/Header";
+import CatStretchImg from "../../images/CatStretchImg";
 
 export default function Landing() {
   return (
     <div className="flex flex-col p-4">
       <Header />
-      <main className="flex-1 flex items-center justify-center p-1">
+      <main className="flex-1 flex flex-col items-center justify-center p-1">
         <div className="text-[#373636]">
           <hr className="text-[#D9D9D9]" />
           <div className="font-semibold py-4 px-1">
@@ -19,6 +20,9 @@ export default function Landing() {
               systems, and engineering architecture.
             </p>
           </div>
+        </div>
+        <div>
+          <CatStretchImg />
         </div>
       </main>
     </div>
