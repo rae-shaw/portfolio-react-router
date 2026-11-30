@@ -7,7 +7,9 @@ export default function Landing() {
     <div>
       <div className="font-semibold py-4 px-1">
         <p>Hi! Welcome to my portfolio site!</p>
-        <p className="py-1 text-sm">I build accessible web experiences.</p>
+        <p className="py-1 text-sm font-normal">
+          I build accessible web experiences.
+        </p>
       </div>
       <hr className="text-[#D9D9D9]" />
       <div className="py-4 px-2">
