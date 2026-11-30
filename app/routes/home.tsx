@@ -3,8 +3,8 @@ import Landing from "../components/views/Landing/Landing";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Rachael Shaw's Portfolio" },
+    { name: "description", content: "Welcome to Rachael Shaw's Portfolio!" },
   ];
 }
 
