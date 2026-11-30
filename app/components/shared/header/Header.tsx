@@ -11,8 +11,8 @@ export default function Header() {
             <li>Experiments</li>
           </ul>
         </nav>
-        <div className="flex w-full flex-1 items-center justify-start">
-          <h1 className="text-base font-semibold py-2">Rachael L Shaw</h1>
+        <div className="flex w-full flex-1 items-center justify-end color-[#8F0E50]">
+          <h1 className="text-lg font-semibold py-2">Rachael L Shaw</h1>
         </div>
       </header>
     </div>

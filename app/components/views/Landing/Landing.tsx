@@ -4,7 +4,7 @@ import CatStretchImg from "../../images/CatStretchImg";
 
 export default function Landing() {
   return (
-    <div className="flex flex-col p-4">
+    <div className="flex flex-col p-4 max-w-[43.75rem] justify-self-center">
       <Header />
       <main className="flex-1 flex flex-col items-center justify-center p-1">
         <div className="text-[#373636]">
