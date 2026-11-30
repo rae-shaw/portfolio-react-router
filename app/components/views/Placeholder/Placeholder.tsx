@@ -6,7 +6,6 @@ export default function Placeholder() {
       <div className="font-semibold py-4 px-1">
         <p>Still stretching into this space</p>
       </div>
-      <hr className="text-[#D9D9D9]" />
       <UnderConstruction />
     </div>
   );
