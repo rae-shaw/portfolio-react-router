@@ -24,6 +24,7 @@ export default function Header() {
           </h1>
         </div>
       </header>
+      <hr className="text-[#D9D9D9]" />
     </div>
   );
 }
