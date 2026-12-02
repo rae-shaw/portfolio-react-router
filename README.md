@@ -1,87 +1,79 @@
-# Welcome to React Router!
+# Rachael Shaw Portfolio
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A personal portfolio site built with React Router 8, React 19, TypeScript, and Tailwind CSS. The app uses server-side rendering and includes a responsive landing page, a shared header, placeholder pages for portfolio sections, custom illustrations, component tests, and Storybook stories.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+## Pages
 
-## Features
+- `/` - Portfolio introduction and professional summary
+- `/about` - About placeholder
+- `/work` - Work placeholder
+- `/experiments` - Experiments placeholder
+- `/blog` - Blog placeholder
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+## Tech Stack
+
+- React 19
+- React Router 8
+- TypeScript
+- Tailwind CSS 4
+- React Aria Components
+- Tailwind Variants
+- Jest and Testing Library
+- Storybook 10
+- Vite
 
 ## Getting Started
 
-### Installation
-
-Install the dependencies:
+Use Node.js 24 when matching the project's Docker environment. Install the locked dependencies:
 
 ```bash
-npm install
+npm ci
 ```
 
-### Development
-
-Start the development server with HMR:
+Start the local development server:
 
 ```bash
 npm run dev
 ```
 
-Your application will be available at `http://localhost:5173`.
+The app is available at `http://localhost:5173` by default.
 
-## Building for Production
+## Scripts
 
-Create a production build:
+| Script | Description |
+| --- | --- |
+| `npm run dev` | Start the React Router development server with hot module replacement. |
+| `npm run build` | Create a production build in `build/client` and `build/server`. |
+| `npm run start` | Serve the production build from `build/server/index.js`. |
+| `npm run test` | Run the Jest test suite in a jsdom environment. |
+| `npm run typecheck` | Generate React Router types and run the TypeScript compiler. |
+| `npm run storybook` | Start Storybook on `http://localhost:6006`. |
+| `npm run build-storybook` | Build the static Storybook site. |
+
+Run the production server after creating a build:
 
 ```bash
 npm run build
+npm run start
 ```
 
-## Deployment
+## Testing and Components
 
-### Docker Deployment
-
-To build and run using Docker:
+Jest tests cover the landing page, placeholder view, header, and illustration components. Component stories are located alongside app components and can be developed and tested in Storybook.
 
 ```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
+npm run test
+npm run typecheck
+npm run storybook
 ```
 
-The containerized application can be deployed to any platform that supports Docker, including:
+## Docker
 
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
+The included Dockerfile performs a dependency install, production build, and starts the built app.
 
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
+```bash
+docker build -t portfolio-react-router .
+docker run --rm -p 3000:3000 portfolio-react-router
 ```
 
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+The container starts the app on port 3000.
