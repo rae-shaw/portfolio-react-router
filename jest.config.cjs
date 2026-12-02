@@ -7,7 +7,7 @@ module.exports = {
         tsconfig: {
           jsx: "react-jsx",
           module: "CommonJS",
-          moduleResolution: "Node",
+          moduleResolution: "bundler",
           esModuleInterop: true,
           verbatimModuleSyntax: false,
         },
