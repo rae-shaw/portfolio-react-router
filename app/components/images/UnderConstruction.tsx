@@ -9,6 +9,7 @@ export default function UnderConstruction() {
       viewBox="0 0 700 613"
       role="img"
       aria-labelledby="title description"
+      className="block w-[clamp(150px,75vw,500px)] max-w-full h-auto"
     >
       <title id="title">Under construction with a stretching cat</title>
       <desc id="description">

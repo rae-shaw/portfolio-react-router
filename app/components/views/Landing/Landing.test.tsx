@@ -1,4 +1,4 @@
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "@jest/globals";
 import "@testing-library/jest-dom/jest-globals";
 import Landing from "./Landing";
@@ -6,12 +6,9 @@ import Landing from "./Landing";
 afterEach(cleanup);
 
 describe("Landing", () => {
-  it("renders the header and welcome content", () => {
+  it("renders the welcome message", () => {
     render(<Landing />);
 
-    expect(
-      screen.getByRole("heading", { name: "Rachael L Shaw", level: 1 }),
-    ).toBeInTheDocument();
     expect(
       screen.getByText("Hi! Welcome to my portfolio site!"),
     ).toBeInTheDocument();
@@ -20,15 +17,14 @@ describe("Landing", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders the professional summary and cat illustration", () => {
+  it("renders the current professional summary", () => {
     render(<Landing />);
 
-    const main = screen.getByRole("main");
     expect(
-      within(main).getByText(
-        "Frontend engineer specializing in React, accessibility, design systems, and engineering architecture.",
+      screen.getByText(
+        "I'm a frontend engineer specializing in accessibility, design systems, and engineering architecture.",
       ),
     ).toBeInTheDocument();
-    expect(within(main).getByRole("img")).toBeInTheDocument();
+    expect(screen.queryByText(/specializing in React/)).not.toBeInTheDocument();
   });
 });

@@ -15,4 +15,8 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {};
+export const Default: Story = {
+  args: {
+    SecondaryText: "This is a placeholder for the about page.",
+  },
+};
