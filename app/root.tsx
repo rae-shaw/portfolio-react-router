@@ -64,7 +64,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
 export default function App() {
   return (
-    <div className="flex flex-col p-4 max-w-[43.75rem] justify-self-center">
+    <div className="flex flex-col p-4 max-w-[43.75rem] justify-self-center justify-center items-center mx-auto">
       <Header />
       <main className="flex-1 flex flex-col items-center justify-center p-1 text-[#373636]">
         <Outlet />
