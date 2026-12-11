@@ -1,5 +1,8 @@
 module.exports = {
   testEnvironment: "jsdom",
+  moduleNameMapper: {
+    "\\.(jpg|jpeg|png|gif|webp|svg)$": "<rootDir>/test/fileMock.cjs",
+  },
   transform: {
     "^.+\\.tsx?$": [
       "ts-jest",
