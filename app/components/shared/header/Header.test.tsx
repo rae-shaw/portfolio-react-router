@@ -27,8 +27,14 @@ describe("Header", () => {
     const navigation = screen.getByRole("navigation");
     const list = within(navigation).getByRole("list");
 
-    expect(within(list).getByText("About")).toBeInTheDocument();
-    expect(within(list).getByText("Work")).toBeInTheDocument();
-    expect(within(list).getByText("Experiments")).toBeInTheDocument();
+    expect(
+      within(list).getByRole("link", { name: "About" }),
+    ).toBeInTheDocument();
+    expect(
+      within(list).getByRole("link", { name: "Work" }),
+    ).toBeInTheDocument();
+    expect(
+      within(list).getByRole("link", { name: "Experiments" }),
+    ).toBeInTheDocument();
   });
 });
