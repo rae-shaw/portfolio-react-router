@@ -27,4 +27,14 @@ describe("Landing", () => {
     ).toBeInTheDocument();
     expect(screen.queryByText(/specializing in React/)).not.toBeInTheDocument();
   });
+
+  it("renders the headshot with descriptive alternative text", () => {
+    render(<Landing />);
+
+    expect(
+      screen.getByRole("img", {
+        name: "Headshot of a woman with magenta hair smiling",
+      }),
+    ).toBeInTheDocument();
+  });
 });
